@@ -50,8 +50,8 @@ ignore-until-fixed = ["PYSEC-2026-311", "PYSEC-2026-3813", "PYSEC-2026-3814", "P
 
 [dependency-groups]
 dev = [
-    "httpx2>=2.16.2",
+    "httpx2>=2.17.0",
     "pytest>=9.2.0",
     "ruff>=0.17.6",
-    "ty>=0.0.114",
+    "ty>=0.0.115",
 ]
