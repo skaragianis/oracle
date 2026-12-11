@@ -46,7 +46,17 @@ all = "error"
 [tool.uv.audit]
 # chromadb advisories in Chroma's HTTP server, unreachable via the embedded PersistentClient;
 # IDs also cover their GHSA aliases.
-ignore-until-fixed = ["PYSEC-2026-311", "PYSEC-2026-3813", "PYSEC-2026-3814", "PYSEC-2026-3815"]
+# orjson (transitive via chromadb), no fixed release; loaded but only called by Chroma's HTTP
+# client/server and FastAPI's ORJSONResponse, none of which we use.
+ignore-until-fixed = [
+    "PYSEC-2026-311",
+    "PYSEC-2026-3813",
+    "PYSEC-2026-3814",
+    "PYSEC-2026-3815",
+    "PYSEC-2026-4403",
+    "PYSEC-2026-4405",
+    "PYSEC-2026-4406",
+]
 
 [dependency-groups]
 dev = [
